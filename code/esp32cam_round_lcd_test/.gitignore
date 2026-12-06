@@ -1,0 +1,5 @@
+/build/
+/managed_components/
+/.idf_cache/
+/sdkconfig
+/sdkconfig.old

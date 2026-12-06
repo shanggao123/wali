@@ -1,0 +1,9 @@
+{
+    "type": "wali-main-v1",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "wali-main-v1"
+        }
+    ]
+}

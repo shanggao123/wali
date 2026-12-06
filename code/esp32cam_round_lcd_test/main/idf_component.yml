@@ -1,0 +1,4 @@
+dependencies:
+  espressif/esp_lcd_gc9a01: "2.0.4"
+  espressif/cjson: "1.7.19~2"
+  espressif/mdns: "1.9.1"
